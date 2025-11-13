@@ -1,0 +1,45 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+dist/
+build/
+
+# Virtual Environment
+venv/
+env/
+ENV/
+.venv
+
+# Jupyter Notebook
+.ipynb_checkpoints
+*.ipynb_checkpoints
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+
+# Data files (optional - uncomment if you don't want to commit data)
+# *.csv
+# data/*.csv
+
+# Model files (optional - uncomment if models are too large)
+# models/*.pkl
+
+# Output files (optional - uncomment if outputs are too large)
+# outputs/*.png
+# outputs/*.pdf
+
+# Environment variables
+.env
+.env.local
+
+# OS
+Thumbs.db
+
